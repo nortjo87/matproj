@@ -1,0 +1,15 @@
+feature_type,feature_name,importance,normalized_importance
+node,electronegativity,0.806561,0.18629935
+node,atomic_radius,0.6178279,0.14270581
+node,atomic_number,0.59103763,0.1365178
+node,ionization_energy,0.5177493,0.11958967
+node,valence_electrons,0.4106128,0.09484329
+node,group,0.3401151,0.07855974
+node,electron_affinity,0.3254587,0.07517441
+node,atomic_weight,0.30580327,0.0706344
+node,atomic_volume,0.24603233,0.056828517
+node,period,0.16818331,0.038846962
+edge,bond_length,,
+edge,bond_type,,
+edge,delta_en,,
+edge,delta_radius,,

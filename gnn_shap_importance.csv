@@ -1,0 +1,15 @@
+feature_type,feature_name,shap_importance,normalized_importance
+node,electron_affinity,232059.98,0.4415904
+node,atomic_volume,155454.9,0.29581746
+node,period,137993.84,0.26259056
+node,ionization_energy,0.2902107,5.5224626e-07
+node,group,0.16668285,3.171833e-07
+node,electronegativity,0.15235296,2.899147e-07
+node,valence_electrons,0.120440766,2.2918853e-07
+node,atomic_number,0.068565086,1.3047352e-07
+node,atomic_radius,0.056496404,1.0750785e-07
+node,atomic_weight,0.0047018244,8.947172e-09
+edge,bond_length,,
+edge,bond_type,,
+edge,delta_en,,
+edge,delta_radius,,
