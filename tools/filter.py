@@ -177,7 +177,7 @@ def step4_filter_spacegroup(df):
                 continue
 
             sg = SpaceGroup(sg_symbol)
-            if sg.int_number in ALLOWED_SG_NUMBERS:
+            if sg.int_number in ALLOWED_SG_NUBMERS:
                 selected.append(idx)
         except Exception:
             continue
