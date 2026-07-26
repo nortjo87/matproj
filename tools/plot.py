@@ -1,11 +1,11 @@
 import numpy as np
-# import torch
+import torch
 from sklearn.metrics import confusion_matrix
 import matplotlib.pyplot as plt
 from sklearn.metrics import precision_recall_curve, average_precision_score
 from sklearn.preprocessing import LabelBinarizer
 
-# @torch.no_grad()
+@torch.no_grad()
 def _gnn_predict(model,loader,device):
     model.eval()
     y_true = []
@@ -20,7 +20,7 @@ def _gnn_predict(model,loader,device):
 
         y_true.extend(data.y.view(-1).cpu().numpy())
         y_pred.extend(pred.cpu().numpy())
-        y_score.extend(prob.cpu().numpy())
+        y_score.extend(prob.detach().cpu().numpy())
 
     return np.array(y_true),np.array(y_pred),np.array(y_score)
 
